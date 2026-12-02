@@ -1,0 +1,7 @@
+Algorithm,Sizes used,Measured k,k for n²,k for n log n,Best description
+Bubble Sort,"100 – 10,000",2.06 ± 0.01,2.00,1.13,≈ n²
+Insertion Sort,"100 – 10,000",2.05 ± 0.01,2.00,1.13,≈ n²
+Shell Sort,"1,000 – 1,000,000",1.26 ± 0.01,2.00,1.10,between n log n and n²
+Quick Sort,"1,000 – 1,000,000",1.13 ± 0.00,2.00,1.10,≈ n log n
+Merge Sort,"1,000 – 1,000,000",1.13 ± 0.00,2.00,1.10,≈ n log n
+sorted(),"1,000 – 1,000,000",1.11 ± 0.01,2.00,1.10,≈ n log n
